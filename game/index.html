@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawnlight Catch — The Glassmere Ledger</title>
+<meta name="description" content="A complete fishing game on a dawn lake: cast, read the bite, fight the fish on a tension line, count every catch in the ledger, and spend the day's coins on better gear.">
+<style>
+  html, body {
+    margin: 0; height: 100%; overflow: hidden;
+    background: radial-gradient(120% 120% at 50% 0%, #243447 0%, #101c2a 70%);
+    display: grid; place-items: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #game {
+    display: block; touch-action: none; cursor: pointer;
+    border-radius: 10px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 217, 138, 0.25);
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Dawnlight Catch: a fishing game. Aim with A and D, hold space to charge a cast, release to cast, strike when the bobber plunges, then hold to reel while keeping line tension in the green."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
